@@ -1,0 +1,57 @@
+# Frozen Final Experimental Protocol for Phase D07 (Locked in D06)
+protocol:
+  version: "1.0.0-D07-frozen"
+  frozen_date: "2026-12-15"
+  primary_configuration:
+    eligible_cities: 49
+    geographical_groups: 47
+    evaluation_design: "leave_one_geographical_group_out"
+    transportation_modes: ["walking", "cycling", "driving"]
+    travel_time_minutes: 30
+    deficiency_percentile: 35
+    threshold_policy: "inclusive_le"
+    population_policy: "retain_zero_pop"
+    min_support: 0.05
+    pattern_length: 2
+    selection_budget: 2
+    candidate_pool_definition: "union_of_frequent_itemsets_training_only"
+    tie_breaking_policy: "lexicographic_canonical"
+    objective_tolerance: 1.0e-12
+    random_seed: 42
+    random_seed_collection: [42, 43, 44, 45, 46]
+    population_aggregation_training: "pooled_city_membership_population"
+    population_aggregation_evaluation:
+      primary: "D_macro_city_worst_coverage"
+      secondary: ["B_macro_city_mean_coverage", "A_pooled_mean_coverage", "C_pooled_worst_coverage", "E_worst_of_macro_scenarios", "geographical_group_macro_average"]
+
+  methods:
+    primary_benchmarks:
+      - "B01_random"
+      - "B02_support_ranking"
+      - "B03_weighted_support_ranking"
+      - "B04_single_scenario_exact"
+      - "B05_unweighted_multiscenario_exact"
+    proposed_pamps:
+      - "M01_pamps_mean"
+      - "M02_pamps_worst"
+    matched_ablation_variants:
+      - "B02_support_ranking__mean_support"
+      - "B03_weighted_support_ranking__mean_weighted_support"
+      - "B05_unweighted_multiscenario_exact__worst_case"
+
+  experimental_groups:
+    E01: "Mining correctness verification"
+    E02: "Mining computational performance"
+    E03: "Primary benchmark comparison (47 grouped-CV folds)"
+    E04: "Geographically grouped cross-city evaluation & historical partition check"
+    E05: "Transportation-mode sensitivity (walking, cycling, driving)"
+    E06: "Travel-time sensitivity (15, 30, 45, 60, 90 min — both transfer and reselection)"
+    E07: "Deficiency-percentile sensitivity (20, 25, 30, 35, 40; plus strict_lt & exclude_zero_pop)"
+    E08: "Pattern length and selection budget sensitivity (k=1,2,3; len=2,3,4 feasibility)"
+    E09: "Matched ablation studies (7 pairwise component isolations)"
+
+  statistical_analysis_plan:
+    unit_of_analysis: "city_and_geographical_group"
+    metrics: ["paired_mean_diff", "paired_median_diff", "percentage_point_gain", "win_tie_loss", "bootstrap_ci_or_wilcoxon_exploratory"]
+    multiple_comparisons: "holm_bonferroni_for_secondary"
+    independence_caveat: "Overlapping CV training sets induce fold dependence; inferential tests are exploratory."

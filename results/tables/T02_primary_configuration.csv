@@ -1,0 +1,11 @@
+Parameter,Value
+Protocol version,1.0.0-D07-frozen
+Opportunity categories (I=4),"Grocery, Healthcare, Education, Social support"
+Metric family,Contour cumulative POI accessibility
+Primary transportation scenarios,"Walking, Cycling, Driving (30 min)"
+Deficiency threshold,City-local 35th percentile (inclusive <=)
+Population cohort policy,Retain zero-population tracts (w_i = 0)
+Minimum support,0.05 (training-only union across scenarios)
+Primary pattern length & budget,"len = 2, budget k = 2 (|P| = 6, C(6,2) = 15)"
+Validation scheme,47-fold leave-one-geographical-group-out CV
+Random seed & bootstrap,"Seed 42; 10,000 conditional group-block resamples"

@@ -1,0 +1,10 @@
+Metric,Value
+Total source urban areas,50
+Eligible urban areas (4-category),49
+Excluded urban areas,1 (louisville: missing 60 Social Support metrics)
+Canonical eligible census tract records,"37,360"
+Unique geographical census tract GEOIDs,"37,344"
+Exact duplicate tract records removed,"6 (bridgeport: 3, new-york: 3)"
+Zero-population tracts retained,301
+Geographical evaluation groups,47 (2 multi-city connected components)
+Materialized scenario transaction files,81 (75 core + 6 sensitivity policies)

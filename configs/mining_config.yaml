@@ -1,0 +1,17 @@
+# Provisional frequent pattern mining and selection configuration
+mining:
+  min_support: 0.05
+  primary_pattern_length: 2
+  additional_pattern_lengths:
+    - 3
+    - 4
+  auto_relax_support: false
+
+selection:
+  primary_budget: 2
+  population_weighting: true
+  optimization_method: "exact_enumeration"
+  deterministic_tie_breaking: "lexicographic"
+  validate_budget_against_candidates: true
+
+provisional_status: true

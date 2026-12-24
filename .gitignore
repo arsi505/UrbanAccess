@@ -1,0 +1,50 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.pytest_tmp/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE & OS caches
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Raw datasets & large archives (never commit or redistribute source data)
+data/raw/*
+!data/raw/.gitkeep
+*.zip
+*.tar.gz
+*.tgz
+*.gz
+*.7z
+
+# Generated intermediate & processed datasets
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Sensitive local configuration & temporary files
+.env
+*.local.yaml
+*.secret
+*.tmp
+*.log
+tmp/

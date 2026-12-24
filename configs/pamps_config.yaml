@@ -1,0 +1,30 @@
+# PAMPS optimization configuration (Phase D05)
+pamps:
+  methods:
+    - "M01_pamps_mean"
+    - "M02_pamps_worst"
+  optimization_strategy: "exact_enumeration"
+  scenario_collection:
+    - "walking_30m_p35"
+    - "cycling_30m_p35"
+    - "driving_30m_p35"
+  population_weighting: true
+  candidate_pool:
+    definition: "union_of_frequent_itemsets"
+    min_support: 0.05
+    pattern_length: 2
+  selection_budget: 2
+  objective_comparison:
+    tolerance: 1.0e-12
+    equal_scenario_weights: true
+  tie_breaking:
+    policy: "lexicographic_canonical"
+    secondary_objective: "none"
+  edge_cases:
+    zero_denominator: "infeasible_zero_population"
+    insufficient_candidates: "infeasible_insufficient_candidates"
+  diagnostics:
+    record_all_combinations: true
+    identify_nondominated: true
+  historical_reproduction:
+    tie_breaking_notes: "Phase 7 pilot used (min, mean) secondary tie-break; D05 M02 uses pure minimax + lexicographic canonical tie-break."

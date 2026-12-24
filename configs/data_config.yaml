@@ -1,0 +1,39 @@
+# Provisional data configuration (subject to D01 dataset audit)
+dataset:
+  name: "Spatial Access of America"
+  paper_doi: "10.1038/s41597-025-05440-8"
+  dataset_doi: "10.6084/m9.figshare.28330463"
+  raw_archive: "data/raw/access.zip"
+  metrics_dictionary: "data/raw/access_metrics.csv"
+
+spatial:
+  unit: "census_tract"
+  service_categories:
+    - "grocery"
+    - "healthcare"
+    - "education"
+    - "social_support"
+
+scenarios:
+  transportation_modes:
+    - "walking"
+    - "cycling"
+    - "driving"
+  primary_travel_time_minutes: 30
+  sensitivity_travel_times_minutes:
+    - 15
+    - 30
+    - 45
+    - 60
+    - 90
+
+deficiency:
+  primary_percentile: 35
+  sensitivity_percentiles:
+    - 20
+    - 25
+    - 30
+    - 35
+    - 40
+
+provisional_status: true

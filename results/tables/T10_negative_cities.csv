@@ -1,0 +1,6 @@
+city_id,eval_group,n_tracts,total_population,m01_worst,baseline_worst,worst_delta_pp,m01_redundancy,base_redundancy
+bridgeport,geo_group_04,230,970224.0,0.3581,0.3925,-3.4476,0.7807,0.7612
+buffalo,geo_group_05,278,973034.0,0.4085,0.4085,-0.0026,0.6877,0.7381
+hartford,geo_group_14,275,1062305.0,0.3395,0.3620,-2.2453,0.8356,0.8432
+jacksonville,geo_group_17,268,1218983.0,0.3898,0.3949,-0.5058,0.5554,0.5909
+providence,geo_group_32,317,1400491.0,0.3478,0.3680,-2.0236,0.7585,0.7760

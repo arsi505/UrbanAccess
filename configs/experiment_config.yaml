@@ -1,0 +1,14 @@
+# Provisional experiment execution configuration
+experiment:
+  random_seed: 42
+  preliminary_cities_exploratory_only: true
+  require_identical_candidate_pools: true
+  require_equivalent_budgets: true
+  output_dirs:
+    audits: "results/audits"
+    metrics: "results/metrics"
+    tables: "results/tables"
+    figures: "results/figures"
+    logs: "results/logs"
+
+provisional_status: true

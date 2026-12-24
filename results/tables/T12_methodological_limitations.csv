@@ -1,0 +1,9 @@
+ID,Limitation
+L01,"City-local P35 thresholds measure relative deficiency, not absolute deprivation."
+L02,"4-service candidate space (I=4) is small (6 pairs, 4 triples, 1 quadruple)."
+L03,Discrete zero-threshold ties inflate walking Social Support deficiency to 72.61%.
+L04,Overlapping 47 grouped-CV training sets make inferential tests exploratory.
+L05,49 urban areas were previously examined in pilot work (not untouched confirmatory data).
+L06,"M01, M02, and unweighted B05 tie 47/47 folds on primary len=2, k=2."
+L07,5 of 49 cities experienced lower worst-case coverage under M01 than B02.
+L08,Full clean-environment dataset regeneration is deferred to D10.

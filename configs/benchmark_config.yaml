@@ -1,0 +1,36 @@
+# Benchmark selection configuration (Phase D04)
+benchmarks:
+  methods:
+    - "B01_random"
+    - "B02_support_ranking"
+    - "B03_weighted_support_ranking"
+    - "B04_single_scenario_exact"
+    - "B05_unweighted_multiscenario_exact"
+  nominal_scenario: "walking_30m_p35"
+  primary_scenarios:
+    - "walking_30m_p35"
+    - "cycling_30m_p35"
+    - "driving_30m_p35"
+  candidate_pool:
+    definition: "union_of_frequent_itemsets"
+    min_support: 0.05
+    pattern_length: 2
+  selection_budget: 2
+  random_baseline:
+    primary_seed: 42
+    seed_collection: [42, 43, 44, 45, 46]
+    exact_expectation_max_combinations: 1000
+  tie_breaking:
+    policy: "lexicographic_canonical"
+    objective_tolerance: 1.0e-12
+  population_aggregation:
+    training_denominator: "pooled_city_membership_population"
+    evaluation_reporting: "city_level_macro_average"
+  variants:
+    B02_mean_support: true
+    B03_mean_weighted_support: true
+    B05_unweighted_worst_case: true
+  historical_reproduction:
+    nominal_scenario: "walking_30m_p35"
+    tie_breaking: "python_max_first_seen"
+    notes: "Preserved for D06 historical pilot reconciliation; production D04 uses lexicographic_canonical."

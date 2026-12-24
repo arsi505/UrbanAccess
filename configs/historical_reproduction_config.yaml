@@ -1,0 +1,38 @@
+# Historical Phase 7 Pilot Reproduction Configuration (D06)
+historical_reproduction:
+  source_package: "preliminary/urbanaccess_full_pilot"
+  source_results_json: "preliminary/urbanaccess_full_pilot/results.json"
+  development_cities:
+    - "austin"
+    - "boston"
+    - "chicago"
+    - "miami"
+    - "seattle"
+  categories:
+    - "Grocery"
+    - "Healthcare"
+    - "Education"
+    - "Social support"
+  metric_family: "Contour"
+  primary_time_minutes: 30
+  sensitivity_times_minutes: [15, 30, 45]
+  deficiency_percentile: 35
+  threshold_policy: "inclusive_le"
+  zero_population_policy: "retain_zero_pop"
+  min_support: 0.05
+  pattern_length: 2
+  selection_budget: 2
+  nominal_scenario: "walking_30m_p35"
+  primary_scenarios:
+    - "walking_30m_p35"
+    - "cycling_30m_p35"
+    - "driving_30m_p35"
+  methods:
+    support: "B02_support_ranking"
+    weighted_support: "B03_weighted_support_ranking"
+    nominal_exact: "B04_single_scenario_exact"
+    mean_exact: "M01_pamps_mean"
+    robust_exact: "M02_pamps_worst"
+  aggregation: "D_macro_city_worst_coverage"
+  sensitivity_mode: "transfer_30m_patterns_to_15_45m"
+  external_overlap_policy: "exclude_dev_geoids_retain_overlapping_external_cities"

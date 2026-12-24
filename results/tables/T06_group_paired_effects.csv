@@ -1,0 +1,18 @@
+Comparison,Metric,Mean Diff (pp),95% Block CI (pp),W/T/L,Holm Wilcoxon p (Exploratory)
+M01_vs_B02,worst_coverage,+4.6216,"[+3.31, +6.09]",42/0/5,3.27e-09
+M01_vs_B02,mean_coverage,+1.4827,"[+0.81, +2.19]",35/0/12,1.48e-03
+M01_vs_B02,mean_pairwise_redundancy,-9.7953,"[-11.20, -8.40]",47/0/0,3.13e-13
+M01_vs_B03,worst_coverage,+4.6216,"[+3.31, +6.09]",42/0/5,3.27e-09
+M01_vs_B03,mean_coverage,+1.4827,"[+0.81, +2.19]",35/0/12,1.48e-03
+M01_vs_B03,mean_pairwise_redundancy,-9.7953,"[-11.20, -8.40]",47/0/0,3.13e-13
+M01_vs_B04,worst_coverage,+4.6216,"[+3.31, +6.09]",42/0/5,3.27e-09
+M01_vs_B04,mean_coverage,+1.4827,"[+0.81, +2.19]",35/0/12,1.48e-03
+M01_vs_B04,mean_pairwise_redundancy,-9.7953,"[-11.20, -8.40]",47/0/0,3.13e-13
+M01_vs_B05,worst_coverage,+0.0000,"[+0.00, +0.00]",0/47/0,Exact tie
+M01_vs_B05,mean_coverage,+0.0000,"[+0.00, +0.00]",0/47/0,Exact tie
+M01_vs_B05,mean_pairwise_redundancy,+0.0000,"[+0.00, +0.00]",0/47/0,Exact tie
+M02_vs_M01,worst_coverage,+0.0000,"[+0.00, +0.00]",0/47/0,Exact tie
+M02_vs_M01,mean_coverage,+0.0000,"[+0.00, +0.00]",0/47/0,Exact tie
+M02_vs_M01,mean_pairwise_redundancy,+0.0000,"[+0.00, +0.00]",0/47/0,Exact tie
+M01_vs_B01_exact_expectation,worst_coverage,+3.6741,"[+2.97, +4.43]",46/0/1,5.97e-13
+M01_vs_B01_exact_expectation,mean_coverage,+5.1683,"[+4.50, +5.84]",47/0/0,3.13e-13

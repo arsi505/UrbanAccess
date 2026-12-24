@@ -1,0 +1,8 @@
+Method ID,Name,Objective,Multi-Scenario,Pop-Weighted
+B01_random,Random Selection,Uniform random sampling of k=2 pairs (seed 42) + exact 15-combo expectation,No,No
+B02_support_ranking,Conventional Support,Top-k by ordinary transaction support in nominal walking scenario,No,No
+B03_weighted_support_ranking,Weighted Support,Top-k by individual population-weighted support in nominal walking scenario,No,Yes
+B04_single_scenario_exact,Single-Scenario Exact,Exact union population coverage in nominal walking scenario,No,Yes
+B05_unweighted_multiscenario_exact,Unweighted Multi-Scenario,Exact mean-scenario unweighted union transaction coverage,Yes,No
+M01_pamps_mean,PAMPS-Mean,Exact arithmetic mean of scenario union population coverages,Yes,Yes
+M02_pamps_worst,PAMPS-Worst,Exact minimum (worst-case) scenario union population coverage,Yes,Yes
