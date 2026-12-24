@@ -102,7 +102,7 @@ Tested on **Windows (AMD64, Python 3.11.9, CPU-only, 16 GB RAM)**.
 
 ```powershell
 # 1. Clone the repository and create a virtual environment
-git clone https://github.com/<your-username>/UrbanAccess.git
+git clone https://github.com/arsi505/UrbanAccess.git
 cd UrbanAccess
 py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock
@@ -163,4 +163,4 @@ UrbanAccess/
 - D. R. Roberts et al., "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure," *Ecography*, vol. 40, no. 8, pp. 913–929, 2017. `https://doi.org/10.1111/ecog.02881`
 - C. Nadeau and Y. Bengio, "Inference for the Generalization Error," *Machine Learning*, vol. 52, no. 3, pp. 239–281, 2003. `https://doi.org/10.1023/a:1024068626366`
 
-Original project source code is maintained independently of the third-party *Spatial Access of America* dataset (`CC BY 4.0`). No source-code license file has been added pending repository owner selection.
+Original project source code is released under the [MIT License](LICENSE), maintained independently of the third-party *Spatial Access of America* dataset (`CC BY 4.0`).
